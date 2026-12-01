@@ -1,0 +1,8 @@
+placeholder,type,original,segment
+⟦N001⟧,number,85%,P0001
+⟦U001⟧,unit,%,P0001
+⟦N002⟧,number,25,P0001
+⟦U002⟧,unit,°C,P0001
+⟦N003⟧,number,3,P0001
+⟦F001⟧,formula,pH < 3,P0001
+⟦N004⟧,number,"1,024",P0001

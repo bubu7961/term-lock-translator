@@ -1,0 +1,142 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "C1",
+      "name": "段落对齐",
+      "result": "PASS",
+      "detail": "源文件段落 1 / 译文件段落 1"
+    },
+    {
+      "id": "C2",
+      "name": "数字保留",
+      "result": "PASS",
+      "detail": "原文数字 4 个 / 译文数字 4 个"
+    },
+    {
+      "id": "C8",
+      "name": "占位符还原",
+      "result": "SKIP",
+      "detail": "原文占位符 0 个 / 译文残留 0 个"
+    },
+    {
+      "id": "C3",
+      "name": "单位保留（辅助）",
+      "result": "PASS",
+      "detail": "单位符号齐全"
+    },
+    {
+      "id": "C5",
+      "name": "否定保留（辅助）",
+      "result": "PASS",
+      "detail": "未发现否定丢失"
+    },
+    {
+      "id": "C6",
+      "name": "术语一致性",
+      "result": "PASS",
+      "detail": "锁定术语 9 条，未发现禁用变体"
+    }
+  ],
+  "issues": [],
+  "metrics": {
+    "source_paragraphs": 1,
+    "segments": 1,
+    "numbers": {
+      "src": 4,
+      "tgt": 4,
+      "missing": [],
+      "extra": []
+    },
+    "placeholders": {
+      "src": 0,
+      "leftover": 0
+    },
+    "units_missing": [],
+    "negation_gaps": [],
+    "glossary": {
+      "details": [
+        {
+          "term": "transition metal catalyst",
+          "target": "过渡金属催化剂",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "catalyst",
+          "target": "催化剂",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "reaction rate",
+          "target": "反应速率",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "conversion rate",
+          "target": "转化率",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "substrate",
+          "target": "底物",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "acidic conditions",
+          "target": "酸性条件",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "complex",
+          "target": "配合物",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "molecular weight",
+          "target": "分子量",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "high-performance liquid chromatography (HPLC)",
+          "target": "高效液相色谱（HPLC）",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        }
+      ],
+      "fail": false
+    }
+  },
+  "segments": [
+    {
+      "id": "P0001",
+      "src_chars": 372,
+      "tgt_chars": 123
+    }
+  ]
+}

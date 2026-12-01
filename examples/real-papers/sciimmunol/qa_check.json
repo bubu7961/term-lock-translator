@@ -1,0 +1,223 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "C1",
+      "name": "段落对齐",
+      "result": "PASS",
+      "detail": "源文件段落 3 / 译文件段落 3"
+    },
+    {
+      "id": "C2",
+      "name": "数字保留",
+      "result": "PASS",
+      "detail": "原文数字 30 个 / 译文数字 30 个"
+    },
+    {
+      "id": "C8",
+      "name": "占位符还原",
+      "result": "SKIP",
+      "detail": "原文占位符 0 个 / 译文残留 0 个"
+    },
+    {
+      "id": "C3",
+      "name": "单位保留（辅助）",
+      "result": "PASS",
+      "detail": "单位符号齐全"
+    },
+    {
+      "id": "C5",
+      "name": "否定保留（辅助）",
+      "result": "PASS",
+      "detail": "未发现否定丢失"
+    },
+    {
+      "id": "C6",
+      "name": "术语一致性",
+      "result": "PASS",
+      "detail": "锁定术语 20 条，未发现禁用变体"
+    }
+  ],
+  "issues": [],
+  "metrics": {
+    "source_paragraphs": 3,
+    "segments": 3,
+    "numbers": {
+      "src": 30,
+      "tgt": 30,
+      "missing": [],
+      "extra": []
+    },
+    "placeholders": {
+      "src": 0,
+      "leftover": 0
+    },
+    "units_missing": [],
+    "negation_gaps": [],
+    "glossary": {
+      "details": [
+        {
+          "term": "inflammatory bowel disease (IBD)",
+          "target": "炎症性肠病（IBD）",
+          "src_hits": 1,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "monocyte",
+          "target": "单核细胞",
+          "src_hits": 12,
+          "tgt_hits": 13,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "macrophage",
+          "target": "巨噬细胞",
+          "src_hits": 9,
+          "tgt_hits": 9,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "monocyte-derived cell",
+          "target": "单核细胞来源细胞",
+          "src_hits": 2,
+          "tgt_hits": 3,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "heterogeneity",
+          "target": "异质性",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "susceptibility gene",
+          "target": "易感基因",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "hyperinflammatory",
+          "target": "高炎症性",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "aconitate decarboxylase 1 (ACOD1)",
+          "target": "乌头酸脱羧酶 1（ACOD1）",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "proinflammatory",
+          "target": "促炎",
+          "src_hits": 4,
+          "tgt_hits": 4,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "regulatory",
+          "target": "调节性",
+          "src_hits": 4,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "cytokine",
+          "target": "细胞因子",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "tumor necrosis factor (TNF)",
+          "target": "肿瘤坏死因子（TNF）",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "interleukin-1β (IL-1β)",
+          "target": "白细胞介素-1β（IL-1β）",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "prostaglandin E2",
+          "target": "前列腺素 E2",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "nitric oxide synthase 2 (NOS2)",
+          "target": "一氧化氮合酶 2（NOS2）",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "arginase 2 (ARG2)",
+          "target": "精氨酸酶 2（ARG2）",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "bone marrow (BM)",
+          "target": "骨髓（BM）",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "egress",
+          "target": "迁出",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "colitis",
+          "target": "结肠炎",
+          "src_hits": 3,
+          "tgt_hits": 3,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "homeostatic",
+          "target": "稳态的",
+          "src_hits": 2,
+          "tgt_hits": 0,
+          "forbidden_hits": [],
+          "status": "WARN"
+        }
+      ],
+      "fail": false
+    }
+  }
+}

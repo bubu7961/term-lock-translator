@@ -1,0 +1,10 @@
+id,source_term,target_term,pos,domain,freq,status,evidence,forbidden_variants,note
+T01,transition metal catalyst,过渡金属催化剂,n.,催化化学,1,locked,P0001,过渡金属触媒|过渡金属催化介质,
+T02,catalyst,催化剂,n.,催化化学,2,locked,P0001,触媒|催化媒介|催化物,
+T03,reaction rate,反应速率,n.,物理化学,1,locked,P0001,反应速度|反应速率常数,
+T04,conversion rate,转化率,n.,化学,1,locked,P0001,转换率|转化比例,
+T05,substrate,底物,n.,化学,1,locked,P0001,基质|受质,
+T06,acidic conditions,酸性条件,n.,化学,1,locked,P0001,酸性环境|酸条件,
+T07,complex,配合物,n.,配位化学,1,candidate,P0001,络合物|复合物|复杂化合物,"原文 'complex 1,024 molecular weight compound' 语法不完整，存在两种读法；暂按配位化学语境译作配合物，需人工确认"
+T08,molecular weight,分子量,n.,化学,1,locked,P0001,分子质量|分子重量,
+T09,high-performance liquid chromatography (HPLC),高效液相色谱（HPLC）,n.,分析化学,1,locked,P0001,高压液相色谱|高性能液相色谱,

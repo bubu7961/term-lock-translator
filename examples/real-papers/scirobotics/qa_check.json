@@ -1,0 +1,207 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "C1",
+      "name": "段落对齐",
+      "result": "PASS",
+      "detail": "源文件段落 2 / 译文件段落 2"
+    },
+    {
+      "id": "C2",
+      "name": "数字保留",
+      "result": "PASS",
+      "detail": "原文数字 0 个 / 译文数字 0 个"
+    },
+    {
+      "id": "C8",
+      "name": "占位符还原",
+      "result": "SKIP",
+      "detail": "原文占位符 0 个 / 译文残留 0 个"
+    },
+    {
+      "id": "C3",
+      "name": "单位保留（辅助）",
+      "result": "PASS",
+      "detail": "单位符号齐全"
+    },
+    {
+      "id": "C5",
+      "name": "否定保留（辅助）",
+      "result": "PASS",
+      "detail": "未发现否定丢失"
+    },
+    {
+      "id": "C6",
+      "name": "术语一致性",
+      "result": "PASS",
+      "detail": "锁定术语 18 条，未发现禁用变体"
+    }
+  ],
+  "issues": [],
+  "metrics": {
+    "source_paragraphs": 2,
+    "segments": 2,
+    "numbers": {
+      "src": 0,
+      "tgt": 0,
+      "missing": [],
+      "extra": []
+    },
+    "placeholders": {
+      "src": 0,
+      "leftover": 0
+    },
+    "units_missing": [],
+    "negation_gaps": [],
+    "glossary": {
+      "details": [
+        {
+          "term": "DNA polycube",
+          "target": "DNA 多立方体",
+          "src_hits": 4,
+          "tgt_hits": 4,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "nanoscale",
+          "target": "纳米尺度",
+          "src_hits": 4,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "self-assembly",
+          "target": "自组装",
+          "src_hits": 3,
+          "tgt_hits": 5,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "building block",
+          "target": "构建模块",
+          "src_hits": 6,
+          "tgt_hits": 6,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "minimal kit design",
+          "target": "最小套件设计",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "inverse design",
+          "target": "逆向设计",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "three-dimensional (3D)",
+          "target": "三维（3D）",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "lattice",
+          "target": "晶格",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "Menger cube",
+          "target": "门格立方体",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "functional cargo",
+          "target": "功能货物",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "carbon nanotube",
+          "target": "碳纳米管",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "top-down",
+          "target": "自上而下",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "bottom-up",
+          "target": "自下而上",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "constrained optimization",
+          "target": "约束优化",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "multiscale simulation",
+          "target": "多尺度模拟",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "misassembled",
+          "target": "错误组装",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "out-of-equilibrium",
+          "target": "非平衡",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "invader cube",
+          "target": "入侵立方体",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        }
+      ],
+      "fail": false
+    }
+  }
+}

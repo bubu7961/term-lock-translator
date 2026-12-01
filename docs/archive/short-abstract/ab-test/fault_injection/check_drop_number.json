@@ -1,0 +1,75 @@
+{
+  "overall": "FAIL",
+  "checks": [
+    {
+      "id": "C1",
+      "name": "段落对齐",
+      "result": "PASS",
+      "detail": "源文件段落 1 / 译文件段落 1"
+    },
+    {
+      "id": "C2",
+      "name": "数字保留",
+      "result": "FAIL",
+      "detail": "原文数字 4 个 / 译文数字 3 个；缺失 [{'seg': 'P0001', 'number': '85%', 'count': 1}]"
+    },
+    {
+      "id": "C8",
+      "name": "占位符还原",
+      "result": "SKIP",
+      "detail": "原文占位符 0 个 / 译文残留 0 个"
+    },
+    {
+      "id": "C3",
+      "name": "单位保留（辅助）",
+      "result": "WARN",
+      "detail": "缺失单位 [{'seg': 'P0001', 'unit': '%', 'count': 1}]"
+    },
+    {
+      "id": "C5",
+      "name": "否定保留（辅助）",
+      "result": "PASS",
+      "detail": "未发现否定丢失"
+    }
+  ],
+  "issues": [
+    "译文缺失或改写了原文数字",
+    "存在单位符号缺失，需人工确认"
+  ],
+  "metrics": {
+    "source_paragraphs": 1,
+    "segments": 1,
+    "numbers": {
+      "src": 4,
+      "tgt": 3,
+      "missing": [
+        {
+          "seg": "P0001",
+          "number": "85%",
+          "count": 1
+        }
+      ],
+      "extra": []
+    },
+    "placeholders": {
+      "src": 0,
+      "leftover": 0
+    },
+    "units_missing": [
+      {
+        "seg": "P0001",
+        "unit": "%",
+        "count": 1
+      }
+    ],
+    "negation_gaps": [],
+    "glossary": null
+  },
+  "segments": [
+    {
+      "id": "P0001",
+      "src_chars": 372,
+      "tgt_chars": 105
+    }
+  ]
+}

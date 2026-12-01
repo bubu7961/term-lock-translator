@@ -1,0 +1,247 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "C1",
+      "name": "段落对齐",
+      "result": "PASS",
+      "detail": "源文件段落 4 / 译文件段落 4"
+    },
+    {
+      "id": "C2",
+      "name": "数字保留",
+      "result": "PASS",
+      "detail": "原文数字 27 个 / 译文数字 27 个"
+    },
+    {
+      "id": "C8",
+      "name": "占位符还原",
+      "result": "SKIP",
+      "detail": "原文占位符 0 个 / 译文残留 0 个"
+    },
+    {
+      "id": "C3",
+      "name": "单位保留（辅助）",
+      "result": "PASS",
+      "detail": "单位符号齐全"
+    },
+    {
+      "id": "C5",
+      "name": "否定保留（辅助）",
+      "result": "PASS",
+      "detail": "未发现否定丢失"
+    },
+    {
+      "id": "C6",
+      "name": "术语一致性",
+      "result": "PASS",
+      "detail": "锁定术语 23 条，未发现禁用变体"
+    }
+  ],
+  "issues": [],
+  "metrics": {
+    "source_paragraphs": 4,
+    "segments": 4,
+    "numbers": {
+      "src": 27,
+      "tgt": 27,
+      "missing": [],
+      "extra": []
+    },
+    "placeholders": {
+      "src": 0,
+      "leftover": 0
+    },
+    "units_missing": [],
+    "negation_gaps": [],
+    "glossary": {
+      "details": [
+        {
+          "term": "RAS/MAPK pathway",
+          "target": "RAS/MAPK 通路",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "RAF inhibitor",
+          "target": "RAF 抑制剂",
+          "src_hits": 4,
+          "tgt_hits": 4,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "Type 1 RAF inhibitor",
+          "target": "1 型 RAF 抑制剂",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "binding kinetics",
+          "target": "结合动力学",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "tumor-selective",
+          "target": "肿瘤选择性",
+          "src_hits": 0,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "dose-limiting toxicity",
+          "target": "剂量限制性毒性",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "BRAF(V600X)",
+          "target": "BRAF(V600X)",
+          "src_hits": 3,
+          "tgt_hits": 3,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "dimer-driven",
+          "target": "二聚体驱动",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "allosteric",
+          "target": "变构",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "paradoxical activation",
+          "target": "矛盾性激活",
+          "src_hits": 0,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "therapeutic index",
+          "target": "治疗指数",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "MEK inhibitor",
+          "target": "MEK 抑制剂",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "EGFR antagonist",
+          "target": "EGFR 拮抗剂",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "monomeric",
+          "target": "单体的",
+          "src_hits": 1,
+          "tgt_hits": 0,
+          "forbidden_hits": [],
+          "status": "WARN"
+        },
+        {
+          "term": "dimeric",
+          "target": "二聚体的",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "standard of care",
+          "target": "标准治疗",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "dissociation",
+          "target": "解离",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "drug clearance",
+          "target": "药物清除",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "priming",
+          "target": "预激活",
+          "src_hits": 0,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "kinase",
+          "target": "激酶",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "conformation",
+          "target": "构象",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "αC-helix",
+          "target": "αC 螺旋",
+          "src_hits": 2,
+          "tgt_hits": 2,
+          "forbidden_hits": [],
+          "status": "PASS"
+        },
+        {
+          "term": "DFG motif",
+          "target": "DFG 基序",
+          "src_hits": 1,
+          "tgt_hits": 1,
+          "forbidden_hits": [],
+          "status": "PASS"
+        }
+      ],
+      "fail": false
+    }
+  }
+}

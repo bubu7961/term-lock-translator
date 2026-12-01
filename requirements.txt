@@ -1,0 +1,4 @@
+# PDF/DOCX 输入整理与文档生成所需依赖
+# 检查脚本 check_translation.py 与单元测试仅使用标准库，无需安装依赖。
+pymupdf>=1.24
+python-docx>=1.1

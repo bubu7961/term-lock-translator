@@ -1,0 +1,176 @@
+{
+  "sciimmunol": {
+    "segments": 3,
+    "skill": {
+      "overall": "PASS",
+      "checks": {
+        "C1": "PASS",
+        "C2": "PASS",
+        "C8": "SKIP",
+        "C3": "PASS",
+        "C5": "PASS",
+        "C6": "PASS"
+      },
+      "numbers": {
+        "src": 30,
+        "tgt": 30,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "baseline": {
+      "run1": {
+        "overall": "PASS",
+        "segments": 3,
+        "numbers": {
+          "src": 30,
+          "tgt": 30,
+          "missing": [],
+          "extra": []
+        },
+        "checks": {
+          "C1": "PASS",
+          "C2": "PASS",
+          "C8": "SKIP",
+          "C3": "PASS",
+          "C5": "PASS",
+          "C6": "PASS"
+        }
+      },
+      "run2": {
+        "overall": "PASS",
+        "segments": 3,
+        "numbers": {
+          "src": 30,
+          "tgt": 30,
+          "missing": [],
+          "extra": []
+        },
+        "checks": {
+          "C1": "PASS",
+          "C2": "PASS",
+          "C8": "SKIP",
+          "C3": "PASS",
+          "C5": "PASS",
+          "C6": "PASS"
+        }
+      }
+    }
+  },
+  "science": {
+    "segments": 4,
+    "skill": {
+      "overall": "PASS",
+      "checks": {
+        "C1": "PASS",
+        "C2": "PASS",
+        "C8": "SKIP",
+        "C3": "PASS",
+        "C5": "PASS",
+        "C6": "PASS"
+      },
+      "numbers": {
+        "src": 27,
+        "tgt": 27,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "baseline": {
+      "run1": {
+        "overall": "PASS",
+        "segments": 4,
+        "numbers": {
+          "src": 27,
+          "tgt": 27,
+          "missing": [],
+          "extra": []
+        },
+        "checks": {
+          "C1": "PASS",
+          "C2": "PASS",
+          "C8": "SKIP",
+          "C3": "PASS",
+          "C5": "PASS",
+          "C6": "PASS"
+        }
+      },
+      "run2": {
+        "overall": "FAIL",
+        "segments": 4,
+        "numbers": {
+          "src": 27,
+          "tgt": 27,
+          "missing": [],
+          "extra": []
+        },
+        "checks": {
+          "C1": "PASS",
+          "C2": "PASS",
+          "C8": "SKIP",
+          "C3": "PASS",
+          "C5": "PASS",
+          "C6": "FAIL"
+        }
+      }
+    }
+  },
+  "scirobotics": {
+    "segments": 2,
+    "skill": {
+      "overall": "PASS",
+      "checks": {
+        "C1": "PASS",
+        "C2": "PASS",
+        "C8": "SKIP",
+        "C3": "PASS",
+        "C5": "PASS",
+        "C6": "PASS"
+      },
+      "numbers": {
+        "src": 0,
+        "tgt": 0,
+        "missing": [],
+        "extra": []
+      }
+    },
+    "baseline": {
+      "run1": {
+        "overall": "PASS",
+        "segments": 2,
+        "numbers": {
+          "src": 0,
+          "tgt": 0,
+          "missing": [],
+          "extra": []
+        },
+        "checks": {
+          "C1": "PASS",
+          "C2": "PASS",
+          "C8": "SKIP",
+          "C3": "PASS",
+          "C5": "PASS",
+          "C6": "PASS"
+        }
+      },
+      "run2": {
+        "overall": "PASS",
+        "segments": 2,
+        "numbers": {
+          "src": 0,
+          "tgt": 0,
+          "missing": [],
+          "extra": []
+        },
+        "checks": {
+          "C1": "PASS",
+          "C2": "PASS",
+          "C8": "SKIP",
+          "C3": "PASS",
+          "C5": "PASS",
+          "C6": "PASS"
+        }
+      }
+    }
+  }
+}
